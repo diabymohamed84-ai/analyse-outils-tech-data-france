@@ -2,7 +2,8 @@
 
 Projet d'analyse de données portant sur la demande des outils Tech, Data et IA en France. L'objectif est d'identifier les technologies les plus recherchées par métier à travers un pipeline de préparation sous **Python** et une restitution interactive sous **Power BI**.
 
-![Aperçu du rapport Power BI](assets/rapport_powerbi.png)
+![<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8c27713-0788-4f07-804a-7029c2f517e5" />
+(assets/rapport_powerbi.png)
 
 ---
 
